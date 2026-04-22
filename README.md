@@ -11,7 +11,7 @@ Vous pouvez installer ce package directement depuis GitHub en utilisant `remotes
 install.packages("remotes")
 
 # Installation du package
-remotes::install_github("VOTRE_NOM_UTILISATEUR/fahsound")
+remotes::install_github("jessydms/fahsound")
 ```
 
 ## Utilisation
